@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Event Registration</h3>
+<form id="regForm">
+Name: <input name="name" required><br>
+Email: <input name="email" type="email" required><br>
+<button type="submit">Register</button>
+</form>
+<p id="msg"></p>
+<script>
+document.getElementById('regForm').onsubmit = e => {
+e.preventDefault();
+const f=e.target;
+document.getElementById('msg').innerText=`Thank you ${f.name.value}! Registered with ${f.email.value}.`;
+f.reset();
+}
+</script>
+</body>
+</html>
