@@ -5,6 +5,7 @@
 <form id="regForm">
 Name: <input name="name" required><br>
 Email: <input name="email" type="email" required><br>
+Phone: <input name="phone" type="tel" required><br>
 <button type="submit">Register</button>
 </form>
 <p id="msg"></p>
@@ -12,7 +13,7 @@ Email: <input name="email" type="email" required><br>
 document.getElementById('regForm').onsubmit = e => {
 e.preventDefault();
 const f=e.target;
-document.getElementById('msg').innerText=`Thank you ${f.name.value}! Registered with ${f.email.value}.`;
+document.getElementById('msg').innerText=`Thank you ${f.name.value}! Registered with ${f.email.value} and ${f.phone.value}.`;
 f.reset();
 }
 </script>
